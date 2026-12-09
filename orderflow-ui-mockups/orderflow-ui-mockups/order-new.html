@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Create order · OrderFlow</title>
+<link rel="stylesheet" href="assets/app.css">
+</head><body class="">
+<div class="app"><aside class="sidebar"><div class="brand"><div class="brand-mark"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7z"/><circle cx="7" cy="18.5" r="1.6"/><circle cx="17" cy="18.5" r="1.6"/></svg></div><div><div class="brand-name">OrderFlow</div><div class="brand-sub">Ops Console</div></div></div><nav class="nav"><div class="nav-label">MAIN</div><a class="" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg><span>Dashboard</span></a><a class="" href="leads.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg><span>Lead Inbox</span><span class="pill">24</span></a><a class="on" href="orders.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span>Orders</span><span class="pill ghost">112</span></a><a class="" href="customers.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13A4 4 0 0 1 16 11"/></svg><span>Customers</span></a><a class="" href="products.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg><span>Products</span></a><div class="nav-label">DELIVERY</div><a class="" href="deliveries.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 17V5a1 1 0 0 0-1-1H2a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h2"/><path d="M14 8h4l4 4v4a1 1 0 0 1-1 1h-1"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><span>Dispatch Board</span><span class="pill ghost">38</span></a><a class="" href="riders.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="18.5" cy="17.5" r="3.5"/><path d="M15 6a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/><path d="M12 17.5V14l-3-3 4-3 2 3h2"/></svg><span>Own Riders</span></a><a class="" href="couriers.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg><span>Courier Partners</span></a><div class="nav-label">ENGAGE</div><a class="" href="messaging.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg><span>Messaging</span></a><a class="" href="reports.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l3.5-4 3 2.5L20 7"/></svg><span>Reports</span></a><a class="" href="settings.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.6 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.6a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg><span>Settings</span></a></nav><div class="side-foot"><div class="side-user"><span class="avatar">NP</span><div><div class="nm">Nuwan Perera</div><div class="rl">Operations Manager</div></div></div></div></aside>
+<div class="main"><header class="topbar"><h1>Create order</h1><span class="crumb">/ New</span><div class="search"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input placeholder="Search orders, customers, tracking no…"></div><button class="icon-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg><span class="dot"></span></button><button class="icon-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></button></header><div class="content">
+<div class="page-head">
+  <div style="display:flex;align-items:center;gap:12px">
+    <a class="btn sm" href="orders.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></a>
+    <div><h2>Create order</h2><p>Manual entry — for phone calls, walk-ins or converting a lead.</p></div>
+  </div>
+  <div class="actions"><button class="btn">Save as draft</button>
+  <button class="btn primary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" width="12" height="12"><path d="m4 12 5.5 5.5L20 6.5"/></svg> Create order</button></div>
+</div>
+
+<div class="grid col-2-1">
+  <div style="display:flex;flex-direction:column;gap:14px">
+    <div class="card">
+      <div class="card-head"><h3>1 · Customer</h3>
+        <div class="actions"><button class="btn sm">Search existing</button></div></div>
+      <div class="card-body">
+        <div class="row c2">
+          <div class="field"><label>Full name</label><input class="input" value="Sahan Wickramasinghe"></div>
+          <div class="field"><label>Phone (primary)</label><input class="input focus" value="075 229 3341">
+            <div class="hint">Used for SMS notifications and the tracking link.</div></div>
+        </div>
+        <div class="row c2">
+          <div class="field"><label>WhatsApp number</label><input class="input" placeholder="Same as primary"></div>
+          <div class="field"><label>Email (optional)</label><input class="input" placeholder="name@example.com"></div>
+        </div>
+        <div class="field"><label>Delivery address</label>
+          <textarea class="textarea">No. 88, Temple Road, Maharagama</textarea></div>
+        <div class="row c3">
+          <div class="field"><label>City</label><input class="input" value="Maharagama"></div>
+          <div class="field"><label>District</label><select class="selectbox"><option>Colombo</option></select></div>
+          <div class="field"><label>Postal code</label><input class="input" value="10280"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><h3>2 · Products</h3>
+        <div class="actions"><button class="btn sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg> Add product</button></div></div>
+      <div class="card-body flush">
+        <table><thead><tr><th>Product</th><th>Unit price</th><th>Qty</th><th class="t-right">Total</th><th></th></tr></thead>
+        <tbody>
+          <tr><td><div class="t-strong">Face Wash combo (3 pcs)</div><div class="t-mut mono">FW-CMB-03</div></td>
+            <td class="num">Rs 1,750</td><td><input class="input" style="width:62px;padding:5px 8px" value="1"></td>
+            <td class="num t-strong t-right">Rs 1,750</td><td class="t-right"><svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><circle cx="5" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="19" cy="12" r="1.7"/></svg></td></tr>
+          <tr><td><div class="t-strong">Aloe Gel 100ml</div><div class="t-mut mono">AG-100</div></td>
+            <td class="num">Rs 400</td><td><input class="input" style="width:62px;padding:5px 8px" value="1"></td>
+            <td class="num t-strong t-right">Rs 400</td><td class="t-right"><svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><circle cx="5" cy="12" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="19" cy="12" r="1.7"/></svg></td></tr>
+        </tbody></table>
+        <div style="padding:14px 16px;border-top:1px solid var(--line-soft)">
+          <div class="kv"><span class="k">Subtotal</span><span class="v num">Rs 2,150</span></div>
+          <div class="kv"><span class="k">Delivery fee</span><span class="v num">Rs 350</span></div>
+          <div class="kv" style="border-top:1px solid var(--line);margin-top:6px;padding-top:10px">
+            <span class="k" style="font-weight:700;color:var(--ink)">Total</span>
+            <span class="v num" style="font-size:16px">Rs 2,500</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><h3>3 · Delivery method</h3></div>
+      <div class="card-body">
+        <div class="opt sel"><span class="radio on"></span>
+          <div><div class="t">Own delivery rider</div>
+          <div class="s">Assign to one of your in-house riders. You control the route and the COD collection.</div></div>
+          <select class="selectbox" style="width:180px;margin-left:auto">
+            <option>Pradeep S. — Nugegoda</option></select></div>
+        <div class="opt"><span class="radio"></span>
+          <div><div class="t">3rd-party courier</div>
+          <div class="s">Waybill is created over the courier API and a tracking link is generated automatically.</div></div>
+          <select class="selectbox" style="width:180px;margin-left:auto"><option>Koombiyo Express</option></select></div>
+        <div class="opt"><span class="radio"></span>
+          <div><div class="t">Customer pickup</div>
+          <div class="s">No delivery job is created; the customer collects from the Colombo store.</div></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div style="display:flex;flex-direction:column;gap:14px">
+    <div class="card">
+      <div class="card-head"><h3>Order source</h3></div>
+      <div class="card-body">
+        <div class="field"><label>Channel</label>
+          <select class="selectbox"><option>Manual — phone call</option></select></div>
+        <div class="field"><label>Campaign / reference (optional)</label>
+          <input class="input" placeholder="e.g. Nov-Combo-Promo"></div>
+        <div class="field"><label>Handled by</label>
+          <select class="selectbox"><option>Nuwan Perera (me)</option></select></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><h3>Payment</h3></div>
+      <div class="card-body">
+        <div class="opt sel"><span class="radio on"></span><div><div class="t">Cash on delivery</div>
+          <div class="s">Rider or courier collects Rs 2,500</div></div></div>
+        <div class="opt"><span class="radio"></span><div><div class="t">Bank transfer / paid</div>
+          <div class="s">Slip upload required</div></div></div>
+        <div class="opt"><span class="radio"></span><div><div class="t">Online payment link</div>
+          <div class="s">Sent by SMS to the customer</div></div></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><h3>Notifications</h3></div>
+      <div class="card-body">
+        <div style="display:flex;align-items:center;gap:10px;padding:8px 0">
+          <div style="flex:1"><div class="t-strong" style="font-size:12.8px">Order confirmation SMS</div>
+          <div class="t-mut">Fires as soon as the order is created</div></div><span class="switch on accent"></span></div>
+        <div style="display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid var(--line-soft)">
+          <div style="flex:1"><div class="t-strong" style="font-size:12.8px">Status-change SMS</div>
+          <div class="t-mut">Packed, dispatched, out for delivery, delivered</div></div><span class="switch on accent"></span></div>
+        <div style="display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid var(--line-soft)">
+          <div style="flex:1"><div class="t-strong" style="font-size:12.8px">WhatsApp copy</div>
+          <div class="t-mut">Send the same message on WhatsApp too</div></div><span class="switch"></span></div>
+        <div class="note info" style="margin-top:10px">A tracking link is attached to the dispatch message automatically.</div>
+      </div>
+    </div>
+  </div>
+</div>
+</div></div>
+</div></body></html>

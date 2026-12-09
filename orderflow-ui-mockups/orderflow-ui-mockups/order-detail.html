@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Order detail · OrderFlow</title>
+<link rel="stylesheet" href="assets/app.css">
+</head><body class="">
+<div class="app"><aside class="sidebar"><div class="brand"><div class="brand-mark"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7z"/><circle cx="7" cy="18.5" r="1.6"/><circle cx="17" cy="18.5" r="1.6"/></svg></div><div><div class="brand-name">OrderFlow</div><div class="brand-sub">Ops Console</div></div></div><nav class="nav"><div class="nav-label">MAIN</div><a class="" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg><span>Dashboard</span></a><a class="" href="leads.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg><span>Lead Inbox</span><span class="pill">24</span></a><a class="on" href="orders.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span>Orders</span><span class="pill ghost">112</span></a><a class="" href="customers.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13A4 4 0 0 1 16 11"/></svg><span>Customers</span></a><a class="" href="products.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg><span>Products</span></a><div class="nav-label">DELIVERY</div><a class="" href="deliveries.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 17V5a1 1 0 0 0-1-1H2a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h2"/><path d="M14 8h4l4 4v4a1 1 0 0 1-1 1h-1"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><span>Dispatch Board</span><span class="pill ghost">38</span></a><a class="" href="riders.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="18.5" cy="17.5" r="3.5"/><path d="M15 6a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/><path d="M12 17.5V14l-3-3 4-3 2 3h2"/></svg><span>Own Riders</span></a><a class="" href="couriers.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg><span>Courier Partners</span></a><div class="nav-label">ENGAGE</div><a class="" href="messaging.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg><span>Messaging</span></a><a class="" href="reports.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l3.5-4 3 2.5L20 7"/></svg><span>Reports</span></a><a class="" href="settings.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.6 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.6a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg><span>Settings</span></a></nav><div class="side-foot"><div class="side-user"><span class="avatar">NP</span><div><div class="nm">Nuwan Perera</div><div class="rl">Operations Manager</div></div></div></div></aside>
+<div class="main"><header class="topbar"><h1>Order detail</h1><span class="crumb">/ #OF-10482</span><div class="search"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input placeholder="Search orders, customers, tracking no…"></div><button class="icon-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg><span class="dot"></span></button><button class="icon-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></button></header><div class="content">
+<div class="page-head">
+  <div style="display:flex;align-items:center;gap:12px">
+    <a class="btn sm" href="orders.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></a>
+    <div><h2 style="display:flex;align-items:center;gap:10px">Order #OF-10482 <span class="badge b-teal"><span class="d"></span>Out for Delivery</span> <span class="badge b-amber"><span class="d"></span>COD</span></h2>
+    <p>Created today 09:12 · Meta Ads lead · last updated 8 minutes ago</p></div>
+  </div>
+  <div class="actions">
+    <button class="btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v8H6z"/></svg> Invoice</button>
+    <button class="btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg> Send message</button>
+    <button class="btn dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M19 12l-7 7-7-7"/></svg> Change status</button>
+  </div>
+</div>
+
+<div class="grid col-2-1">
+  <div style="display:flex;flex-direction:column;gap:14px">
+    <div class="card">
+      <div class="card-head"><h3>Items</h3><span class="sub">3 products</span>
+        <div class="actions"><button class="btn sm">Edit items</button></div></div>
+      <div class="card-body flush"><table>
+        <thead><tr><th>Product</th><th>Qty</th><th class="t-right">Line total</th></tr></thead>
+        <tbody><tr><td><div class="cell"><span class="avatar-sm" style="background:var(--canvas);color:var(--muted);border-radius:7px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></span><div><div class="t-strong">Smart Watch X2 — Black</div><div class="t-mut mono">SW-X2-BLK</div></div></div></td><td class="num">1</td><td class="num t-strong t-right">Rs 5,900</td></tr><tr><td><div class="cell"><span class="avatar-sm" style="background:var(--canvas);color:var(--muted);border-radius:7px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></span><div><div class="t-strong">Silicone Strap (extra)</div><div class="t-mut mono">SW-STRP-02</div></div></div></td><td class="num">1</td><td class="num t-strong t-right">Rs 950</td></tr><tr><td><div class="cell"><span class="avatar-sm" style="background:var(--canvas);color:var(--muted);border-radius:7px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></span><div><div class="t-strong">Screen Protector</div><div class="t-mut mono">SW-SP-01</div></div></div></td><td class="num">1</td><td class="num t-strong t-right">Rs 600</td></tr></tbody></table>
+        <div style="padding:14px 16px;border-top:1px solid var(--line-soft)">
+          <div class="kv"><span class="k">Subtotal</span><span class="v num">Rs 7,450</span></div>
+          <div class="kv"><span class="k">Delivery fee</span><span class="v num">Rs 350</span></div>
+          <div class="kv"><span class="k">Discount (WATCH10)</span><span class="v num" style="color:var(--green)">− Rs 350</span></div>
+          <div class="kv" style="border-top:1px solid var(--line);margin-top:6px;padding-top:10px">
+            <span class="k" style="font-weight:700;color:var(--ink)">COD amount to collect</span>
+            <span class="v num" style="font-size:16px">Rs 7,450</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><h3>Delivery</h3>
+        <div class="actions"><button class="btn sm">Change carrier</button>
+        <button class="btn sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v8H6z"/></svg> Label</button></div></div>
+      <div class="card-body">
+        <div class="grid g2" style="gap:16px">
+          <div>
+            <div class="kv"><span class="k">Method</span><span class="v">3rd-party courier</span></div>
+            <div class="kv"><span class="k">Carrier</span><span class="v">Koombiyo Express</span></div>
+            <div class="kv"><span class="k">Waybill</span><span class="v mono">KMB-884213</span></div>
+            <div class="kv"><span class="k">Picked up</span><span class="v">Today 13:30</span></div>
+          </div>
+          <div>
+            <div class="kv"><span class="k">Delivery zone</span><span class="v">Colombo 05</span></div>
+            <div class="kv"><span class="k">COD remit status</span><span class="v"><span class="badge b-amber"><span class="d"></span>Pending</span></span></div>
+            <div class="kv"><span class="k">Attempt</span><span class="v">1 of 3</span></div>
+            <div class="kv"><span class="k">ETA</span><span class="v">Today, before 6:00 PM</span></div>
+          </div>
+        </div>
+        <div style="display:flex;align-items:center;gap:10px;background:var(--canvas);border:1px solid var(--line);
+             border-radius:10px;padding:10px 12px;margin-top:12px">
+          <span style="color:var(--brand)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></span>
+          <div style="flex:1;min-width:0">
+            <div style="font-size:11.5px;color:var(--muted);font-weight:600">Customer tracking link (auto-generated)</div>
+            <div class="mono" style="font-size:12.6px;font-weight:600">https://ofl.lk/t/884213</div>
+          </div>
+          <button class="btn sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> Copy</button>
+          <a class="btn sm" href="tracking.html">Preview</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><h3>Activity &amp; automated messages</h3>
+        <span class="sub">Every status change is logged with the SMS that went out</span></div>
+      <div class="card-body"><div class="tl"><div class="ev done"><div class="ttl">Order created</div><div class="mt">Today 09:12 · Meta Ads lead form · campaign “Watch-Retarget-Nov”</div></div><div class="ev done"><div class="ttl">Confirmation call completed</div><div class="mt">Today 09:41 · Agent: Sanduni R. · COD confirmed</div><div class="msg"><svg width=12 height=12 style=display:inline;vertical-align:-2px viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg> SMS sent: “Hi Kasun, your OrderFlow order #OF-10482 is confirmed. Total Rs 7,450 (COD).”</div></div><div class="ev done"><div class="ttl">Packed &amp; invoice printed</div><div class="mt">Today 11:05 · Warehouse: Colombo Main · 3 items</div></div><div class="ev done"><div class="ttl">Handed to Koombiyo</div><div class="mt">Today 13:30 · Waybill KMB-884213 created via API</div><div class="msg"><svg width=12 height=12 style=display:inline;vertical-align:-2px viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg> SMS sent: “Your parcel is on the way. Track it here: ofl.lk/t/884213”</div></div><div class="ev now"><div class="ttl">Out for delivery</div><div class="mt">Today 15:48 · Rider: Koombiyo agent · Colombo 05 route</div><div class="msg"><svg width=12 height=12 style=display:inline;vertical-align:-2px viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg> SMS sent: “Out for delivery today. Please keep Rs 7,450 ready.”</div></div><div class="ev "><div class="ttl">Delivered</div><div class="mt">Expected today 18:00 · Auto-SMS + review request will fire on delivery</div></div></div></div>
+    </div>
+  </div>
+
+  <div style="display:flex;flex-direction:column;gap:14px">
+    <div class="card">
+      <div class="card-head"><h3>Customer</h3>
+        <div class="actions"><button class="btn sm">View profile</button></div></div>
+      <div class="card-body">
+        <div class="cell" style="margin-bottom:12px">
+          <span class="avatar-sm" style="background:#FFEDE6;color:#C8410F">KS</span>
+          <div><div class="t-strong" style="font-size:14px">Kasun Silva</div>
+          <div class="t-mut">4 previous orders · 1 return</div></div>
+        </div>
+        <div class="kv"><span class="k">Phone</span><span class="v mono">077 123 4567</span></div>
+        <div class="kv"><span class="k">WhatsApp</span><span class="v"><span class="badge b-green"><span class="d"></span>Active</span></span></div>
+        <div class="kv"><span class="k">Email</span><span class="v">kasun.s@gmail.com</span></div>
+        <div style="margin-top:12px;padding-top:12px;border-top:1px solid var(--line-soft)">
+          <div style="font-size:11.5px;color:var(--muted);font-weight:650;margin-bottom:5px">DELIVERY ADDRESS</div>
+          <div style="font-size:13px;line-height:1.55">No. 142/3, Havelock Road,<br>Colombo 05,<br>Western Province</div>
+          <div class="t-mut" style="margin-top:6px">Landmark: near Sarasavi Bookshop</div>
+        </div>
+        <div style="display:flex;gap:7px;margin-top:12px">
+          <button class="btn sm block"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.26-1.26a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call</button>
+          <button class="btn sm block"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg> WhatsApp</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><h3>Attribution</h3></div>
+      <div class="card-body">
+        <div class="kv"><span class="k">Channel</span><span class="v"><span class="src"><span class="chip" style="background:#E6EEFC;color:#1D62D6;font-size:10px;font-weight:800">f</span>Meta Ads</span></span></div>
+        <div class="kv"><span class="k">Campaign</span><span class="v" style="font-size:12px">Watch-Retarget-Nov</span></div>
+        <div class="kv"><span class="k">Ad set</span><span class="v" style="font-size:12px">LAL 3% — 25-44 M</span></div>
+        <div class="kv"><span class="k">Lead ID</span><span class="v mono" style="font-size:11.5px">fb_lead_90217744</span></div>
+        <div class="kv"><span class="k">Cost per lead</span><span class="v num">Rs 162</span></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><h3>Internal notes</h3></div>
+      <div class="card-body">
+        <div class="msg" style="background:var(--canvas);border:1px solid var(--line-soft);border-radius:9px;
+             padding:9px 11px;font-size:12.3px;color:var(--muted);line-height:1.5">
+          <strong style="color:var(--ink)">Sanduni R.</strong> · 09:44<br>
+          Customer asked for delivery after 4 PM. Noted on the waybill.</div>
+        <textarea class="textarea" style="margin-top:10px;min-height:60px" placeholder="Add a note for the team…"></textarea>
+        <button class="btn sm dark" style="margin-top:8px">Add note</button>
+      </div>
+    </div>
+  </div>
+</div>
+</div></div>
+</div></body></html>
